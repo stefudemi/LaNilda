@@ -77,3 +77,11 @@ document.querySelectorAll('.main-nav a').forEach((link) => {
     menuToggle.setAttribute('aria-expanded', 'false');
   });
 });
+
+// WhatsApp: al cargar, la etiqueta se despliega unos segundos y se vuelve a ocultar.
+(function () {
+    const wa = document.querySelector('.wa-float');
+    if (!wa) return;
+    setTimeout(() => wa.classList.add('wa-peek'), 2500);
+    setTimeout(() => wa.classList.remove('wa-peek'), 7500);
+})();
